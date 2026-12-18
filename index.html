@@ -3882,6 +3882,11 @@ body{
         <h3 id="heroNewsTitle">News</h3>
 
         <div class="hero-news-list">
+          <article class="hero-news-item">
+            <span class="hero-news-date">17 Dec 2026</span>
+            <div class="hero-news-text">My sole-authored paper, <a href="#paper-predictive-gain"><em>What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference</em></a>, was accepted at <strong>ICLR 2027</strong>.</div>
+          </article>
+
 
           <article class="hero-news-item hero-news-item--featured">
             <a href="https://dl.acm.org/doi/10.1145/3770855.3818659" target="_blank" rel="noopener noreferrer" aria-label="View The Decision Twin paper">
@@ -4105,6 +4110,7 @@ body{
     <button type="button" class="pub-filter-btn active" data-mode="all">Show all</button>
 
     <span class="pub-filter-label">Year:</span>
+    <button class="pub-filter-btn" data-year="2027">2027</button>
     <button class="pub-filter-btn" data-year="2026">2026</button>
     <button class="pub-filter-btn" data-year="2025">2025</button>
     <button class="pub-filter-btn" data-year="2022">2022</button>
@@ -4119,6 +4125,28 @@ body{
 
 <div class="list pub-list" id="pubList" role="region" aria-label="Scrollable publication list" tabindex="0">
 
+
+<!-- ICLR 2027 paper -->
+<div class="card pub" id="paper-predictive-gain" tabindex="-1" data-paper-theme="ml" data-year="2027" data-topics="reliable-ml,machine-learning,probabilistic-inference">
+  <div aria-hidden="true" style="display:grid;place-items:center;min-height:100px;border-radius:12px;background:#f5f3ff;color:#5b21b6;font-weight:800">ICLR 2027</div>
+  <div>
+    <h3 style="margin-top:0">What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference</h3>
+    <div class="meta">Filippo Cenacchi (sole author).</div>
+    <div class="meta">International Conference on Learning Representations (ICLR 2027) — Accepted.</div>
+    <p>Finite-sample audits of when predictive gains certify additional conditional information under approximate inference, with exact categorical KL bounds.</p>
+    <div class="kvs">
+      <a class="badge" href="https://openreview.net/search?term=What%20Does%20a%20Predictive%20Gain%20Certify%3F%20Auditing%20Information%20Claims%20under%20Approximate%20Inference&amp;group=all&amp;source=forum" target="_blank" rel="noopener">OpenReview search</a>
+      <button type="button" class="badge cite-btn" data-target="bib-predictive-gain">Cite</button>
+    </div>
+    <pre id="bib-predictive-gain" class="bib-entry">@inproceedings{cenacchi2027predictivegain,
+  title = {What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference},
+  author = {Cenacchi, Filippo},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  note = {Accepted}
+}</pre>
+  </div>
+</div>
 
 <!-- KDD Blue Sky paper -->
 <div class="card pub" id="paper-decision-twin" tabindex="-1" data-paper-theme="clinical" data-year="2026" data-topics="humanoid,mental-health,digital-twin,clinical-ai">
