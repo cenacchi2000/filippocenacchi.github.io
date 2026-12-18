@@ -4128,14 +4128,12 @@ body{
 
 <!-- ICLR 2027 paper -->
 <div class="card pub" id="paper-predictive-gain" tabindex="-1" data-paper-theme="ml" data-year="2027" data-topics="reliable-ml,machine-learning,probabilistic-inference">
-  <div aria-hidden="true" style="display:grid;place-items:center;min-height:100px;border-radius:12px;background:#f5f3ff;color:#5b21b6;font-weight:800">ICLR 2027</div>
+  <a href="Predictive_Gain_Cenacchi_Final.pdf" target="_blank" rel="noopener"><img id="predictive-gain-figure" alt="Figure 1: From predictive gain to an information claim" style="width:100%;border-radius:12px;border:1px solid var(--border);box-shadow:var(--shadow)"></a>
   <div>
-    <h3 style="margin-top:0">What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference</h3>
-    <div class="meta">Filippo Cenacchi (sole author).</div>
-    <div class="meta">International Conference on Learning Representations (ICLR 2027) — Accepted.</div>
-    <p>Finite-sample audits of when predictive gains certify additional conditional information under approximate inference, with exact categorical KL bounds.</p>
+    <h3 style="margin-top:0"><a href="Predictive_Gain_Cenacchi_Final.pdf" target="_blank" rel="noopener">What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference</a></h3>
+    <div class="meta">Filippo Cenacchi.</div>
+    <div class="meta">ICLR 2027 — Accepted.</div>
     <div class="kvs">
-      <a class="badge" href="https://openreview.net/search?term=What%20Does%20a%20Predictive%20Gain%20Certify%3F%20Auditing%20Information%20Claims%20under%20Approximate%20Inference&amp;group=all&amp;source=forum" target="_blank" rel="noopener">OpenReview search</a>
       <a class="badge" href="https://github.com/cenacchi2000/Predictive-Gain-Audits" target="_blank" rel="noopener">Code (GitHub)</a>
       <button type="button" class="badge cite-btn" data-target="bib-predictive-gain">Cite</button>
     </div>
@@ -4147,6 +4145,7 @@ body{
   note = {Accepted}
 }</pre>
   </div>
+  <a class="pub-preview" href="Predictive_Gain_Cenacchi_Final.pdf" target="_blank" rel="noopener" aria-label="Read PDF for What Does a Predictive Gain Certify? Auditing Information Claims under Approximate Inference"><img id="predictive-gain-preview" alt="" width="232" height="300" decoding="async"><span>Read PDF</span></a>
 </div>
 
 <!-- KDD Blue Sky paper -->
@@ -7410,6 +7409,7 @@ body{
   const list = document.getElementById('pubList');
   if (!room || !list) return;
   const notes = [
+  ["Predictive_Gain_Cenacchi_Final.pdf","Predictive Gain","","A better predictor may exploit existing information more effectively rather than use new information. We study when a held-out log-score gain supports a claim of additional conditional information. The audit combines a bound on baseline approximation error with finite-sample uncertainty. For a known categorical baseline, we derive an exact reverse-to-forward KL conversion using its smallest probability and one scalar root. For sampled reports, simultaneous probability intervals and normalization constraints yield a failure-aware witness. In matched controlled audits with a known 100-class baseline, the exact conversion gives 300/300 positive certificates versus 7/300 for a generic bound. With identical intervals in a three-class sampled setting, the generic envelope, exact envelope and full construction give 3/100, 25/100 and 91/100 positives. A one-coefficient Bayesian example computes a useful witness without an exact normalizer as input; its guarantee is model-relative. On natural WDBC, Digits and Wine outcomes, six of nine original analyses certify information beyond a training-defined binary summary, not the full continuous input. Sensitivity analyses retain inconclusive Wine results. These findings identify useful regimes while leaving high-dimensional baseline validation open.",null,"Predictive_Gain_Cenacchi_Final.pdf"],
   [
     "3770855.3818659",
     "Decision Twin",
@@ -8489,5 +8489,19 @@ body{
 })();
 </script>
 
+<script type="module">
+import * as pdfjs from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+try {
+ const doc=await pdfjs.getDocument('Predictive_Gain_Cenacchi_Final.pdf').promise;
+ for(const [n,id,crop] of [[1,'predictive-gain-preview',null],[2,'predictive-gain-figure',[108,65,504,285]]]){
+  const p=await doc.getPage(n), v=p.getViewport({scale:1.5}), c=document.createElement('canvas');c.width=v.width;c.height=v.height;
+  await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;
+  let out=c;
+  if(crop){out=document.createElement('canvas');out.width=(crop[2]-crop[0])*1.5;out.height=(crop[3]-crop[1])*1.5;out.getContext('2d').drawImage(c,crop[0]*1.5,crop[1]*1.5,out.width,out.height,0,0,out.width,out.height);}
+  document.getElementById(id).src=out.toDataURL('image/png');
+ }
+} catch(e){console.warn('ICLR PDF preview unavailable',e);}
+</script>
 </body>
 </html> 
