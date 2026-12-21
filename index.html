@@ -3604,6 +3604,23 @@ body{
   </style>
 
   <link rel="stylesheet" href="iphone.css?v=12">
+  <style>
+    .credential-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .credential-grid article{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+    .credential-preview{display:block;padding:12px;background:var(--muted);cursor:zoom-in}
+    .credential-preview:hover{background:#dbeafe}
+    .credential-preview:focus-visible{outline:3px solid var(--brand);outline-offset:-4px}
+    .credential-preview img{display:block;width:100%;height:auto;box-shadow:0 2px 6px #0b12201a}
+    .credential-grid article>div{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:16px;text-align:left}
+    .credential-grid h3{margin:0;font-size:1rem;line-height:1.35;overflow-wrap:anywhere}
+    .credential-grid p{font-size:.85rem;color:var(--subtle);margin:6px 0 12px}
+    .credential-grid ul{display:flex;flex-wrap:wrap;gap:5px;list-style:none;margin:0 0 16px;padding:0}
+    .credential-grid li{color:#234c89;background:#edf4ff;padding:3px 9px;border-radius:10px;font-size:.76rem}
+    .credential-grid div>a{margin-top:auto;font-size:.86rem;font-weight:650;color:var(--brand-ink)}
+    .credential-grid div>a:hover{text-decoration:underline}
+    @media(max-width:1050px){.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.credential-grid{grid-template-columns:1fr}}
+  </style>
 </head>
 <body class="portfolio-home">
   <!-- Sticky Nav -->
@@ -6391,6 +6408,100 @@ body{
   </script>
 </section>
       
+<section id="certificates" class="section" aria-labelledby="certificates-title">
+  <h2 id="certificates-title">Professional Development Certificates</h2>
+  <div class="credential-grid">
+    <article>
+      <a class="credential-preview" href="certificates/BGGRRF98U06C.webp" target="_blank" rel="noopener" aria-label="Enlarge University Teaching certificate">
+        <img src="certificates/BGGRRF98U06C.webp" alt="University Teaching certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>University Teaching</h3>
+        <p>The University of Hong Kong</p>
+        <ul aria-label="Skills"><li>Course design</li><li>Assessment</li><li>Student feedback</li></ul>
+        <a href="https://coursera.org/share/f6683f9a8c96ff154c096101f75b1464" target="_blank" rel="noopener noreferrer" aria-label="Verify University Teaching on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/6B8QRC3ZKTMT.webp" target="_blank" rel="noopener" aria-label="Enlarge Storytelling and influencing: Communicate with impact certificate">
+        <img src="certificates/6B8QRC3ZKTMT.webp" alt="Storytelling and influencing: Communicate with impact certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Storytelling and influencing: Communicate with impact</h3>
+        <p>Macquarie University</p>
+        <ul aria-label="Skills"><li>Storytelling</li><li>Persuasion</li><li>Public speaking</li></ul>
+        <a href="https://coursera.org/verify/6B8QRC3ZKTMT" target="_blank" rel="noopener noreferrer" aria-label="Verify Storytelling and influencing: Communicate with impact on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/ARHLT65CD8R2.webp" target="_blank" rel="noopener" aria-label="Enlarge Developing an Agile Team certificate">
+        <img src="certificates/ARHLT65CD8R2.webp" alt="Developing an Agile Team certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Developing an Agile Team</h3>
+        <p>University of Colorado System</p>
+        <ul aria-label="Skills"><li>Agile planning</li><li>Team facilitation</li><li>Collaboration</li></ul>
+        <a href="https://coursera.org/verify/ARHLT65CD8R2" target="_blank" rel="noopener noreferrer" aria-label="Verify Developing an Agile Team on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/JVVPJKEX5W7P.webp" target="_blank" rel="noopener" aria-label="Enlarge Budgeting and Scheduling Projects certificate">
+        <img src="certificates/JVVPJKEX5W7P.webp" alt="Budgeting and Scheduling Projects certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Budgeting and Scheduling Projects</h3>
+        <p>University of California, Irvine</p>
+        <ul aria-label="Skills"><li>Cost estimation</li><li>Budgeting</li><li>Scheduling</li></ul>
+        <a href="https://coursera.org/verify/JVVPJKEX5W7P" target="_blank" rel="noopener noreferrer" aria-label="Verify Budgeting and Scheduling Projects on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/3SBZUD34JHWU.webp" target="_blank" rel="noopener" aria-label="Enlarge Strategising: Management for Global Competitive Advantage certificate">
+        <img src="certificates/3SBZUD34JHWU.webp" alt="Strategising: Management for Global Competitive Advantage certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Strategising: Management for Global Competitive Advantage</h3>
+        <p>Macquarie University · Specialisation</p>
+        <ul aria-label="Skills"><li>Supply chains</li><li>Sustainability</li><li>Global strategy</li></ul>
+        <a href="https://coursera.org/verify/specialization/3SBZUD34JHWU" target="_blank" rel="noopener noreferrer" aria-label="Verify Strategising: Management for Global Competitive Advantage on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/AMMKPBMEYCFZ.webp" target="_blank" rel="noopener" aria-label="Enlarge Innovation and emerging technology: Be disruptive certificate">
+        <img src="certificates/AMMKPBMEYCFZ.webp" alt="Innovation and emerging technology: Be disruptive certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Innovation and emerging technology: Be disruptive</h3>
+        <p>Macquarie University</p>
+        <ul aria-label="Skills"><li>Technology assessment</li><li>Disruptive innovation</li></ul>
+        <a href="https://coursera.org/verify/AMMKPBMEYCFZ" target="_blank" rel="noopener noreferrer" aria-label="Verify Innovation and emerging technology: Be disruptive on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/YPFCYVPWU3UE.webp" target="_blank" rel="noopener" aria-label="Enlarge Strategic management: Be competitive certificate">
+        <img src="certificates/YPFCYVPWU3UE.webp" alt="Strategic management: Be competitive certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Strategic management: Be competitive</h3>
+        <p>Macquarie University</p>
+        <ul aria-label="Skills"><li>Industry analysis</li><li>Strategic planning</li></ul>
+        <a href="https://coursera.org/verify/YPFCYVPWU3UE" target="_blank" rel="noopener noreferrer" aria-label="Verify Strategic management: Be competitive on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+    <article>
+      <a class="credential-preview" href="certificates/ZMCJ78UUU9BM.webp" target="_blank" rel="noopener" aria-label="Enlarge Advanced Competitive Strategy certificate">
+        <img src="certificates/ZMCJ78UUU9BM.webp" alt="Advanced Competitive Strategy certificate" width="1188" height="918" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Advanced Competitive Strategy</h3>
+        <p>Ludwig-Maximilians-Universität München (LMU)</p>
+        <ul aria-label="Skills"><li>Game theory</li><li>Market competition</li><li>Pricing strategy</li></ul>
+        <a href="https://coursera.org/verify/ZMCJ78UUU9BM" target="_blank" rel="noopener noreferrer" aria-label="Verify Advanced Competitive Strategy on Coursera">Verify on Coursera ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+
    <!-- Experience -->
 <section id="experience" class="section">
   <h2>Experience</h2>
